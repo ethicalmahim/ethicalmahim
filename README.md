@@ -1,6 +1,6 @@
 # Hello 👋, I'm Ethical Mahim
 
-**Cybersecurity Enthusiast | Python Developer | IT Professional**
+**Ethical Hacker**
 
 📍 Sylhet, Bangladesh
 
