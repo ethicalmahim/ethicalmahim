@@ -4,7 +4,7 @@
 <div align="center">
 
 <a href="https://ethicalmahim.com">
-  <img src="./assets/banner.svg" alt="Ethical Mahim — Ethical Hacker in Training" width="100%" />
+  <img src="./assets/banner.svg" alt="Ethical Mahim — Ethical Hacker under Training" width="100%" />
 </a>
 
 <br/>
@@ -46,8 +46,6 @@ Beyond academics, I enjoy exploring how technologies work under the hood, solvin
 
 
 My long-term goal is to contribute to a safer digital world through ethical security practices, continuous learning, and meaningful technological innovation.
-
-> **Every test starts with written authorization and an agreed scope. No exceptions.**
 
 <br/>
 
@@ -100,8 +98,6 @@ My long-term goal is to contribute to a safer digital world through ethical secu
 
 <br/><br/>
 
-<a href="https://tryhackme.com/p/ethicalmahim"><img src="https://tryhackme-badges.s3.amazonaws.com/ethicalmahim.png" alt="TryHackMe badge" /></a>
-
 </div>
 
 <br/>
@@ -121,32 +117,17 @@ My long-term goal is to contribute to a safer digital world through ethical secu
 
 <br/>
 
-## `ethicalmahim@sec:~$ cat rules_of_engagement.txt`
-
-```text
- ┌──────────────────────────────────────────────────────────────────┐
- │  01  I only test systems I own or have WRITTEN permission for.   │
- │  02  Scope is law. Out of scope = off limits.                    │
- │  03  Vulnerabilities get reported responsibly, never exploited.  │
- │  04  I never steal, leak, or destroy data.                       │
- │  05  Skills are for protecting people — not harming them.        │
- └──────────────────────────────────────────────────────────────────┘
-```
-
-> [!WARNING]
-> Everything in my repositories is for **educational purposes and authorized testing only**.
-
 <br/>
 
 ## `ethicalmahim@sec:~$ ping ethicalmahim`
 
 <div align="center">
 
-<a href="https://ethicalmahim.com"><img src="https://img.shields.io/badge/ethicalmahim.com-ffb020?style=for-the-badge&logo=firefoxbrowser&logoColor=070a0f" /></a>
+<a href="https://ethicalmahim.pythonanywhere.com"><img src="https://img.shields.io/badge/Website-ffb020?style=for-the-badge&logo=firefoxbrowser&logoColor=070a0f" /></a>
 <a href="https://linkedin.com/in/ethicalmahim"><img src="https://img.shields.io/badge/LinkedIn-0f151e?style=for-the-badge&logo=linkedin&logoColor=ffb020" /></a>
 <a href="https://x.com/ethicalmahim"><img src="https://img.shields.io/badge/@ethicalmahim-0f151e?style=for-the-badge&logo=x&logoColor=ffb020" /></a>
 <a href="https://facebook.com/ethicalmahim"><img src="https://img.shields.io/badge/Facebook-0f151e?style=for-the-badge&logo=facebook&logoColor=ffb020" /></a>
-<a href="mailto:contact@ethicalmahim.com"><img src="https://img.shields.io/badge/contact@ethicalmahim.com-0f151e?style=for-the-badge&logo=maildotru&logoColor=ffb020" /></a>
+<a href="mailto:mahim02580@gmail.com"><img src="https://img.shields.io/badge/mahim02580@gmail.com-0f151e?style=for-the-badge&logo=maildotru&logoColor=ffb020" /></a>
 
 </div>
 
