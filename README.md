@@ -29,18 +29,23 @@
 └─$ cat about.txt
 
   [+] alias      :: Ethical Mahim
-  [+] role       :: Cybersecurity student · aspiring ethical hacker
-  [+] background :: Python developer — web, desktop & automation
-  [+] base       :: Dhaka, Bangladesh
-  [+] focus      :: Web app security · recon & OSINT · access control
-  [+] motto      :: "Think like an attacker. Act like a defender."
+  [+] role       :: Cybersecurity student at APU
+  [+] base       :: Kuala Lumpur, Malaysia
+  [+] focus      :: Offensive security · Ethical Hacking · Penetration Testing · Malware Analysis
+  [+] motto      :: "I Work Ethically"
 ```
 
-I build software for a living, so I know where it tends to break. I've shipped multi-role
-web apps, desktop business systems and data-collection tools that real organisations use
-every day, and that taught me where **authentication, access control and input handling**
-usually go wrong. Now I'm training to test systems the way an attacker would: map the
-attack surface, probe the weak spots, and write reports a developer can actually act on.
+I am a first-year cybersecurity student studying at Asia Pacific University of Technology and Innovation (APU), Kuala Lumpur, Malaysia with a strong passion for technology, programming, networking, operating system and offensive security.
+
+
+I have a growing technical background in Python, Flask, SQLAlchemy, desktop and web application development, automation, and database management. I am particularly interested in ethical hacking, penetration testing, network security, Linux, vulnerability research and malware analysis.
+
+
+Beyond academics, I enjoy exploring how technologies work under the hood, solving real-world problems, and developing practical solutions through hands-on projects. I am continuously working to strengthen my technical foundations, expand my cybersecurity knowledge, and develop the skills required to become a competent cybersecurity professional.
+
+
+
+My long-term goal is to contribute to a safer digital world through ethical security practices, continuous learning, and meaningful technological innovation.
 
 > **Every test starts with written authorization and an agreed scope. No exceptions.**
 
@@ -48,25 +53,24 @@ attack surface, probe the weak spots, and write reports a developer can actually
 
 ## `ethicalmahim@sec:~$ ls ./arsenal`
 
-**// offensive security**
+**// Offensive Security**
 
-<img src="https://img.shields.io/badge/Kali_Linux-0f151e?style=for-the-badge&logo=kalilinux&logoColor=ffb020" />
 <img src="https://img.shields.io/badge/Reconnaissance-0f151e?style=for-the-badge&logo=hackaday&logoColor=ffb020" />
 <img src="https://img.shields.io/badge/OSINT-0f151e?style=for-the-badge&logo=searxng&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/Web_App_Testing-0f151e?style=for-the-badge&logo=burpsuite&logoColor=ffb020" />
 <img src="https://img.shields.io/badge/OWASP_Top_10-0f151e?style=for-the-badge&logo=owasp&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/Windows_Exploitation-0f151e?style=for-the-badge&logo=windows&logoColor=ffb020" />
 
-**// languages**
+**// Operating Systems**
 
-<img src="https://img.shields.io/badge/Python-0f151e?style=for-the-badge&logo=python&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/C-0f151e?style=for-the-badge&logo=c&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/JavaScript-0f151e?style=for-the-badge&logo=javascript&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/SQL-0f151e?style=for-the-badge&logo=sqlite&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/HTML-0f151e?style=for-the-badge&logo=html5&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/CSS-0f151e?style=for-the-badge&logo=css&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/Kali_Linux-0f151e?style=for-the-badge&logo=kalilinux&logoColor=ffb020" />
 
-**// libraries & frameworks**
+**// Tools & Technologies**
+
+<img src="https://img.shields.io/badge/Git-0f151e?style=for-the-badge&logo=git&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/Postman-0f151e?style=for-the-badge&logo=postman&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/VS_Code-0f151e?style=for-the-badge&logo=vscodium&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/PyCharm-0f151e?style=for-the-badge&logo=pycharm&logoColor=ffb020" />
+
+**// Libraries, Frameworks & DBMS**
 
 <img src="https://img.shields.io/badge/Flask-0f151e?style=for-the-badge&logo=flask&logoColor=ffb020" />
 <img src="https://img.shields.io/badge/SQLAlchemy-0f151e?style=for-the-badge&logo=sqlalchemy&logoColor=ffb020" />
@@ -75,50 +79,14 @@ attack surface, probe the weak spots, and write reports a developer can actually
 <img src="https://img.shields.io/badge/Selenium-0f151e?style=for-the-badge&logo=selenium&logoColor=ffb020" />
 <img src="https://img.shields.io/badge/Pandas-0f151e?style=for-the-badge&logo=pandas&logoColor=ffb020" />
 
-**// tools**
+**// Programming languages**
 
-<img src="https://img.shields.io/badge/Git-0f151e?style=for-the-badge&logo=git&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/Postman-0f151e?style=for-the-badge&logo=postman&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/VS_Code-0f151e?style=for-the-badge&logo=vscodium&logoColor=ffb020" />
-<img src="https://img.shields.io/badge/PyCharm-0f151e?style=for-the-badge&logo=pycharm&logoColor=ffb020" />
-
-<br/>
-
-## `ethicalmahim@sec:~$ ls ./case-files`
-
-> Things I've built — and what building them taught me about breaking them.
-
-| | Project | What it is | 🔐 Security angle |
-|:-:|---|---|---|
-| `01` | **[School Management Platform](https://github.com/ethicalmahim/al-aqsa-school-management-system)**<br/><sub>Python · Flask · SQL · JS</sub> | Multi-role web app running the administration and academics of a real school. **Deployed in production.** | Access boundaries between 3 user roles are exactly where IDOR and privilege-escalation bugs live. |
-| `02` | **[Digital Hisab Khata & Stock Manager](https://github.com/ethicalmahim/digital-hisab-khata-and-stock-manager)**<br/><sub>Python · Tkinter · SQL</sub> | Desktop inventory, sales and accounting system for sanitary & tiles shops. | Financial records demand integrity: input validation and transactional updates stop silent corruption. |
-| `03` | **[Business Directory Scraper](https://github.com/ethicalmahim/business-directory-scraper)**<br/><sub>Python · Requests · BeautifulSoup</sub> | Multi-page scraper that turns public directories into clean, structured data. | The same techniques power OSINT recon — measuring how exposed an organisation really is. |
-
-<br/>
-
-## `ethicalmahim@sec:~$ ./roadmap.sh --status`
-
-| Target | State |
-|---|:-:|
-| Python, C, SQL & web development | ![done](https://img.shields.io/badge/done-46d3b5?style=flat-square) |
-| Kali Linux, recon & OSINT fundamentals | ![done](https://img.shields.io/badge/done-46d3b5?style=flat-square) |
-| Burp Suite, Nmap & Metasploit in depth | ![in progress](https://img.shields.io/badge/in_progress-ffb020?style=flat-square) |
-| PortSwigger Web Security Academy labs | ![in progress](https://img.shields.io/badge/in_progress-ffb020?style=flat-square) |
-| TryHackMe / Hack The Box practice | ![in progress](https://img.shields.io/badge/in_progress-ffb020?style=flat-square) |
-| CompTIA Security+ or eJPT | ![planned](https://img.shields.io/badge/planned-5b6878?style=flat-square) |
-| OSCP | ![long-term](https://img.shields.io/badge/long--term_goal-5b6878?style=flat-square) |
-
-<details>
-<summary><b>📜 training log</b></summary>
-<br/>
-
-```text
-[✔] Hack Windows                                        — Udemy
-[✔] 100 Days of Code: The Complete Python Pro Bootcamp  — Udemy
-[✔] IELTS Band 6.5                                      — British Council
-```
-
-</details>
+<img src="https://img.shields.io/badge/Python-0f151e?style=for-the-badge&logo=python&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/C-0f151e?style=for-the-badge&logo=c&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/JavaScript-0f151e?style=for-the-badge&logo=javascript&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/SQL-0f151e?style=for-the-badge&logo=sqlite&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/HTML-0f151e?style=for-the-badge&logo=html5&logoColor=ffb020" />
+<img src="https://img.shields.io/badge/CSS-0f151e?style=for-the-badge&logo=css&logoColor=ffb020" />
 
 <br/>
 
